@@ -16,8 +16,8 @@ Terminal Emulators
 
 ### iOS
 
-* [ish](https://github.com/tbodt/ish) ⭐ 20,817 | 🐛 655 | 🌐 C | 📅 2026-11-07 - Linux shell for iOS. <https://ish.app>
-* [Blink Shell](https://github.com/blinksh/blink) ⭐ 7,030 | 🐛 369 | 🌐 Swift | 📅 2026-11-09 - Blink Mobile Shell for iOS (Mosh based) <https://blink.sh>
+* [ish](https://github.com/tbodt/ish) ⭐ 20,824 | 🐛 657 | 🌐 C | 📅 2026-11-07 - Linux shell for iOS. <https://ish.app>
+* [Blink Shell](https://github.com/blinksh/blink) ⭐ 7,032 | 🐛 369 | 🌐 Swift | 📅 2026-11-09 - Blink Mobile Shell for iOS (Mosh based) <https://blink.sh>
 * [Yetty](https://github.com/zokrezyl/yetty) ⭐ 99 | 🐛 98 | 🌐 C | 📅 2026-09-05 - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
 * [a-Shell](https://holzschu.github.io/a-Shell_iOS/) - A terminal for iOS, with multiple windows
 * [La Terminal](https://apps.apple.com/us/app/la-terminal/id1629902861) - More than just a simple command-line shell, La Terminal provides a fully-native, first-class touch experience for command-line hackers on iPhone and iPad. <https://blog.xibbon.com/welcome-to-la-terminal/>
@@ -28,29 +28,29 @@ Terminal Emulators
 
 ### Linux
 
-* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,650 | 🐛 2,736 | 🌐 TypeScript | 📅 2026-11-30 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
-* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,396 | 🐛 347 | 🌐 Rust | 📅 2026-11-18 - A cross-platform, GPU-accelerated terminal emulator.
+* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,666 | 🐛 2,729 | 🌐 TypeScript | 📅 2026-12-01 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
+* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,426 | 🐛 345 | 🌐 Rust | 📅 2026-12-01 - A cross-platform, GPU-accelerated terminal emulator.
 * [eDEX-UI](https://github.com/GitSquared/edex-ui) ⚠️ Archived - **\[DEPRECATED]** A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
 * [Hyper](https://github.com/zeit/hyper) ⚠️ Archived - A terminal built on web technologies.
-* [Kitty](https://github.com/kovidgoyal/kitty) ⭐ 35,924 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - A cross-platform, fast, feature full, GPU based terminal emulator
-* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,753 | 🐛 2,000 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
+* [Kitty](https://github.com/kovidgoyal/kitty) ⭐ 35,944 | 🐛 11 | 🌐 Python | 📅 2026-12-01 - A cross-platform, fast, feature full, GPU based terminal emulator
+* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,772 | 🐛 2,004 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
 * [Upterm](https://github.com/railsware/upterm) ⚠️ Archived - **\[DEPRECATED]** A terminal emulator for the 21st century.
-* [electerm](https://github.com/electerm/electerm) ⭐ 15,748 | 🐛 317 | 🌐 JavaScript | 📅 2026-11-30 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
-* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,698 | 🐛 239 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
-* [Rio](https://github.com/raphamorim/rio) ⭐ 7,781 | 🐛 358 | 🌐 Rust | 📅 2026-11-30 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
+* [electerm](https://github.com/electerm/electerm) ⭐ 15,760 | 🐛 320 | 🌐 JavaScript | 📅 2026-12-01 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
+* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,701 | 🐛 240 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
+* [Rio](https://github.com/raphamorim/rio) ⭐ 7,782 | 🐛 357 | 🌐 Rust | 📅 2026-12-01 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
 * [Tilix](https://github.com/gnunn1/tilix) ⭐ 5,744 | 🐛 458 | 🌐 D | 📅 2026-07-01 - Tilix is an advanced GTK3 tiling terminal emulator that follows the Gnome Human Interface Guidelines. <https://gnunn1.github.io/tilix-web/>
 * [Darktile](https://github.com/liamg/darktile) ⭐ 3,082 | 🐛 40 | 🌐 Go | 📅 2023-03-19 - **\[DEPRECATED]** A GPU rendered terminal emulator designed for tiling window managers.
-* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,837 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
+* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,839 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
 * [Termite](https://github.com/thestinger/termite/) ⚠️ Archived - **\[OBSOLETED BY ALACRITTY]** A keyboard-centric VTE-based terminal, aimed at use within a window manager with tiling and/or tabbing support.
 * [Notty](https://github.com/withoutboats/notty) ⭐ 2,327 | 🐛 22 | 🌐 Rust | 📅 2017-03-27 - **\[DEPRECATED]** A new kind of terminal.
-* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,561 | 🐛 108 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
+* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,569 | 🐛 110 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
 * [Tilda](https://github.com/lanoxx/tilda) ⭐ 1,338 | 🐛 158 | 🌐 C | 📅 2026-01-10 - A Gtk based drop down terminal for Linux and Unix.
 * [QTerminal](https://github.com/lxqt/qterminal) ⭐ 728 | 🐛 81 | 🌐 C++ | 📅 2026-11-17 - A lightweight Qt-based terminal emulator.
 * [yaft](https://github.com/uobikiemukot/yaft) ⭐ 690 | 🐛 33 | 🌐 C | 📅 2024-02-05 - yet another framebuffer terminal.
 * [Terminal](https://github.com/elementary/terminal) ⭐ 427 | 🐛 83 | 🌐 Vala | 📅 2026-11-26 - Terminal emulator designed for elementary OS.
 * [Wayst](https://github.com/91861/wayst) ⭐ 345 | 🐛 24 | 🌐 C | 📅 2026-08-09 - A simple terminal emulator.
 * [Fyne Terminal](https://github.com/fyne-io/terminal) ⭐ 331 | 🐛 14 | 🌐 Go | 📅 2026-10-23 - A graphical terminal emulator for Linux using Fyne
-* [Gnome Terminal](https://github.com/GNOME/gnome-terminal) ⭐ 331 | 🐛 0 | 🌐 C++ | 📅 2026-11-30 - A terminal emulator for GNOME.
+* [Gnome Terminal](https://github.com/GNOME/gnome-terminal) ⭐ 331 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 - A terminal emulator for GNOME.
 * [Bobcat](https://github.com/ismail-yilmaz/Bobcat) ⭐ 188 | 🐛 11 | 🌐 C++ | 📅 2026-11-23 - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 * [kermit](https://github.com/orhun/kermit) ⭐ 153 | 🐛 4 | 🌐 C | 📅 2024-06-10 - A VTE-based, simple and froggy terminal emulator.
 * [Termit](https://github.com/nonstop/termit) ⭐ 144 | 🐛 10 | 🌐 C | 📅 2025-09-23 - Terminal emulator based on VTE library with Lua scripting.
@@ -60,7 +60,7 @@ Terminal Emulators
 * [WinkTerm](https://github.com/Cznorth/winkterm) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2026-10-11 - Self-hosted web terminal where AI shares your PTY session; in-terminal `#` chat, SSH, and an HTTP Agent API for remote ops.
 * [Sinclair](https://github.com/wess/sinclair) ⭐ 14 | 🐛 4 | 🌐 Rust | 📅 2026-11-10 - A GPU-accelerated terminal emulator with tabs, splits, themes, kitty keyboard protocol, and shell integration. <https://wess.io/sinclair/>
 * [Alef](https://github.com/almodhfer/alef-term) ⭐ 5 | 🐛 0 | 🌐 Rust | 📅 2026-11-14 - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
-* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
+* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
 * [kiro](https://github.com/AnmiTaliDev/kiro) ⚠️ Archived - A GTK4 and LibAdwaita terminal emulator designed for the GNOME desktop.
 * [Contour](https://contour-terminal.org/) - is a modern, actually fast, modal terminal emulator. It aims to be the daily driver of power users looking for modern terminal features.
 * [foot](https://codeberg.org/dnkl/foot) - A fast, lightweight and minimalistic Wayland terminal emulator.
@@ -82,21 +82,21 @@ Terminal Emulators
 
 ### macOS
 
-* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,650 | 🐛 2,736 | 🌐 TypeScript | 📅 2026-11-30 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
-* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,396 | 🐛 347 | 🌐 Rust | 📅 2026-11-18 - A cross-platform, GPU-accelerated terminal emulator.
+* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,666 | 🐛 2,729 | 🌐 TypeScript | 📅 2026-12-01 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
+* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,426 | 🐛 345 | 🌐 Rust | 📅 2026-12-01 - A cross-platform, GPU-accelerated terminal emulator.
 * [eDEX-UI](https://github.com/GitSquared/edex-ui) ⚠️ Archived - **\[DEPRECATED]** A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
 * [Hyper](https://github.com/zeit/hyper) ⚠️ Archived - A terminal built on web technologies.
-* [Kitty](https://github.com/kovidgoyal/kitty) ⭐ 35,924 | 🐛 10 | 🌐 Python | 📅 2026-11-30 - A cross-platform, fast, feature full, GPU based terminal emulator
-* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,753 | 🐛 2,000 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
-* [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) ⭐ 26,602 | 🐛 579 | 🌐 QML | 📅 2026-05-31 - A good looking terminal emulator which mimics the old cathode display.
+* [Kitty](https://github.com/kovidgoyal/kitty) ⭐ 35,944 | 🐛 11 | 🌐 Python | 📅 2026-12-01 - A cross-platform, fast, feature full, GPU based terminal emulator
+* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,772 | 🐛 2,004 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
+* [cool-retro-term](https://github.com/Swordfish90/cool-retro-term) ⭐ 26,608 | 🐛 579 | 🌐 QML | 📅 2026-05-31 - A good looking terminal emulator which mimics the old cathode display.
 * [Upterm](https://github.com/railsware/upterm) ⚠️ Archived - **\[DEPRECATED]** A terminal emulator for the 21st century.
-* [iTerm2](https://github.com/gnachman/iTerm2) ⭐ 18,348 | 🐛 77 | 🌐 Swift | 📅 2026-11-30 iTerm2 is a terminal emulator for Mac OS X that does amazing things.
-* [electerm](https://github.com/electerm/electerm) ⭐ 15,748 | 🐛 317 | 🌐 JavaScript | 📅 2026-11-30 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
-* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,698 | 🐛 239 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
-* [Rio](https://github.com/raphamorim/rio) ⭐ 7,781 | 🐛 358 | 🌐 Rust | 📅 2026-11-30 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
-* [Kaku](https://github.com/tw93/Kaku) ⭐ 6,276 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 - An AI-friendly Mac terminal with sensible defaults, ready out of the box, built on WezTerm. <https://kaku.fun>
-* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,837 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
-* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,561 | 🐛 108 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
+* [iTerm2](https://github.com/gnachman/iTerm2) ⭐ 18,354 | 🐛 73 | 🌐 Swift | 📅 2026-12-01 iTerm2 is a terminal emulator for Mac OS X that does amazing things.
+* [electerm](https://github.com/electerm/electerm) ⭐ 15,760 | 🐛 320 | 🌐 JavaScript | 📅 2026-12-01 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
+* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,701 | 🐛 240 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
+* [Rio](https://github.com/raphamorim/rio) ⭐ 7,782 | 🐛 357 | 🌐 Rust | 📅 2026-12-01 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
+* [Kaku](https://github.com/tw93/Kaku) ⭐ 6,285 | 🐛 4 | 🌐 Rust | 📅 2026-12-01 - An AI-friendly Mac terminal with sensible defaults, ready out of the box, built on WezTerm. <https://kaku.fun>
+* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,839 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
+* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,569 | 🐛 110 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
 * [Terminology](https://github.com/billiob/terminology) ⭐ 745 | 🐛 38 | 🌐 C | 📅 2026-11-29 - The best terminal emulator based on the Enlightenment Foundation Libraries. <https://www.enlightenment.org/about-terminology>
 * [Bobcat](https://github.com/ismail-yilmaz/Bobcat) ⭐ 188 | 🐛 11 | 🌐 C++ | 📅 2026-11-23 - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 * [Yetty](https://github.com/zokrezyl/yetty) ⭐ 99 | 🐛 98 | 🌐 C | 📅 2026-09-05 - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc
@@ -110,7 +110,7 @@ Terminal Emulators
 * [Sinclair](https://github.com/wess/sinclair) ⭐ 14 | 🐛 4 | 🌐 Rust | 📅 2026-11-10 - A GPU-accelerated terminal emulator with tabs, splits, themes, kitty keyboard protocol, and shell integration. <https://wess.io/sinclair/>
 * [Alef](https://github.com/almodhfer/alef-term) ⭐ 5 | 🐛 0 | 🌐 Rust | 📅 2026-11-14 - An Arabic-first terminal emulator written in Rust: joined letters, right-to-left layout and mixed Arabic/English lines rendered correctly, with GPU acceleration.
 * [Terminal Workspace](https://github.com/EvanAI0331/terminal-workspace) ⭐ 3 | 🐛 7 | 🌐 TypeScript | 📅 2026-05-29 - Cross-project multi-terminal desktop workspace for local development stacks, with real PTYs, saved launch commands, and project inspection.
-* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
+* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
 * Cathode - **\[DEPRECATED]** VINTAGE TERMINAL.
 * [Contour](https://contour-terminal.org/) - is a modern, actually fast, modal terminal emulator. It aims to be the daily driver of power users looking for modern terminal features.
 * [Fig](https://fig.io/) - **\[DEPRECATED]** The next-generation command line. The source of truth for your team’s secrets, scripts, and SSH credentials.
@@ -128,35 +128,35 @@ Terminal Emulators
 
 ### Web
 
-* [Xterm.js](https://github.com/xtermjs/xterm.js) ⭐ 21,392 | 🐛 352 | 🌐 TypeScript | 📅 2026-11-27 - A terminal for the web. <https://xtermjs.org/>
-* [electerm](https://github.com/electerm/electerm) ⭐ 15,748 | 🐛 317 | 🌐 JavaScript | 📅 2026-11-30 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
-* [jQuery Terminal Emulator](https://github.com/jcubic/jquery.terminal) ⭐ 3,242 | 🐛 89 | 🌐 JavaScript | 📅 2026-11-24 - library for creating web based terminals
+* [Xterm.js](https://github.com/xtermjs/xterm.js) ⭐ 21,397 | 🐛 353 | 🌐 TypeScript | 📅 2026-11-27 - A terminal for the web. <https://xtermjs.org/>
+* [electerm](https://github.com/electerm/electerm) ⭐ 15,760 | 🐛 320 | 🌐 JavaScript | 📅 2026-12-01 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
+* [jQuery Terminal Emulator](https://github.com/jcubic/jquery.terminal) ⭐ 3,242 | 🐛 88 | 🌐 JavaScript | 📅 2026-12-01 - library for creating web based terminals
 * [AnderShell 3000](https://github.com/andersevenrud/retro-css-shell-demo) ⭐ 341 | 🐛 3 | 🌐 SCSS | 📅 2024-06-25 - Retro looking terminal in CSS <https://crt.no/>
 * [Yetty](https://github.com/zokrezyl/yetty) ⭐ 99 | 🐛 98 | 🌐 C | 📅 2026-09-05 - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
 * [WinkTerm](https://github.com/Cznorth/winkterm) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2026-10-11 - Self-hosted browser terminal (xterm.js) with shared PTY AI, SSH, and Agent HTTP API.
 
 ### Windows
 
-* [Windows Terminal](https://github.com/microsoft/terminal) ⭐ 105,569 | 🐛 1,799 | 🌐 C++ | 📅 2026-11-30 -  The new Windows Terminal, and the original Windows console host - all in the same place!
-* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,650 | 🐛 2,736 | 🌐 TypeScript | 📅 2026-11-30 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
-* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,396 | 🐛 347 | 🌐 Rust | 📅 2026-11-18 - A cross-platform, GPU-accelerated terminal emulator.
+* [Windows Terminal](https://github.com/microsoft/terminal) ⭐ 105,576 | 🐛 1,795 | 🌐 C++ | 📅 2026-12-02 -  The new Windows Terminal, and the original Windows console host - all in the same place!
+* [Tabby](https://github.com/Eugeny/tabby) ⭐ 75,666 | 🐛 2,729 | 🌐 TypeScript | 📅 2026-12-01 - A terminal for a more modern age (formerly Terminus) <https://tabby.sh/>
+* [Alacritty](https://github.com/jwilm/alacritty) ⭐ 66,426 | 🐛 345 | 🌐 Rust | 📅 2026-12-01 - A cross-platform, GPU-accelerated terminal emulator.
 * [eDEX-UI](https://github.com/GitSquared/edex-ui) ⚠️ Archived - **\[DEPRECATED]** A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.
 * [Hyper](https://github.com/zeit/hyper) ⚠️ Archived - A terminal built on web technologies.
-* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,753 | 🐛 2,000 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
-* [Cmder](https://github.com/cmderdev/cmder) ⭐ 27,014 | 🐛 78 | 🌐 PowerShell | 📅 2026-11-30 - Lovely console emulator package for Windows.
-* [electerm](https://github.com/electerm/electerm) ⭐ 15,748 | 🐛 317 | 🌐 JavaScript | 📅 2026-11-30 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
-* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,698 | 🐛 239 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
+* [Wezterm](https://github.com/wez/wezterm) ⭐ 29,772 | 🐛 2,004 | 🌐 Rust | 📅 2026-11-30 - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust. <https://wezfurlong.org/wezterm/>
+* [Cmder](https://github.com/cmderdev/cmder) ⭐ 27,016 | 🐛 78 | 🌐 PowerShell | 📅 2026-12-01 - Lovely console emulator package for Windows.
+* [electerm](https://github.com/electerm/electerm) ⭐ 15,760 | 🐛 320 | 🌐 JavaScript | 📅 2026-12-01 - Terminal / ssh / sftp / ftp / telnet / serialport / RDP / VNC / Spice client(linux, mac, win). <https://electerm.org/>
+* [Mosh](https://github.com/mobile-shell/mosh) ⭐ 14,701 | 🐛 240 | 🌐 C++ | 📅 2026-03-22 - Mobile Shell.
 * [Fluent Terminal](https://github.com/felixse/FluentTerminal) ⭐ 9,600 | 🐛 240 | 🌐 C# | 📅 2026-10-23 - A Terminal Emulator based on UWP and web technologies.
-* [ConEmu](https://github.com/Maximus5/ConEmu) ⭐ 9,297 | 🐛 1,074 | 🌐 C++ | 📅 2026-11-15 - Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more.
-* [Rio](https://github.com/raphamorim/rio) ⭐ 7,781 | 🐛 358 | 🌐 Rust | 📅 2026-11-30 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
+* [ConEmu](https://github.com/Maximus5/ConEmu) ⭐ 9,299 | 🐛 1,074 | 🌐 C++ | 📅 2026-11-15 - Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more.
+* [Rio](https://github.com/raphamorim/rio) ⭐ 7,782 | 🐛 357 | 🌐 Rust | 📅 2026-12-01 - A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
 * [wsltty](https://github.com/mintty/wsltty) ⭐ 3,196 | 🐛 28 | 🌐 C | 📅 2025-09-02 - Mintty as a terminal for Bash on Ubuntu on Windows / WSL. It has the look and feel of PuTTY
 * [ConsoleZ](https://github.com/cbucher/console) ⭐ 2,911 | 🐛 31 | 🌐 C++ | 📅 2021-06-06 - Windows console window enhancement. It is a fork of Console project.
-* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,837 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
-* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,561 | 🐛 108 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
+* [Extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,839 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - The swiss army chainsaw of terminal emulators. <https://extraterm.org>
+* [tty7](https://github.com/l0ng-ai/tty7) ⭐ 1,569 | 🐛 110 | 🌐 Rust | 📅 2026-11-30 - A GPU-rendered, daemon-backed terminal in pure Rust; a persistent daemon holds the PTYs so sessions survive quitting the app (no tmux). Built on Zed's gpui and Alacritty's VT core.
 * [Terminology](https://github.com/billiob/terminology) ⭐ 745 | 🐛 38 | 🌐 C | 📅 2026-11-29 - The best terminal emulator based on the Enlightenment Foundation Libraries [http://terminolo.gy/)](http://terminolo.gy/)
 * [Bobcat](https://github.com/ismail-yilmaz/Bobcat) ⭐ 188 | 🐛 11 | 🌐 C++ | 📅 2026-11-23 - A modern, feature-rich, cross-platform terminal emulator built with U++ framework.
 * [Yetty](https://github.com/zokrezyl/yetty) ⭐ 99 | 🐛 98 | 🌐 C | 📅 2026-09-05 - New generation terminal with remote graphics, remote GUI, rich scrolling buffer, plots, diagrams, etc.
-* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
+* [Vanitty](https://github.com/stasadance/vanitty) ⭐ 3 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-01 - A lightweight Rust and Tauri rewrite of Hyper, rendered with xterm.js and WebGL. Imports Hyper configs and themes. <https://vanitty.dev>
 * [AbsoluteTelnet/SSH](https://www.celestialsoftware.net/) - Commercial Windows SSH, SFTP, Telnet, serial, and terminal emulation client with smart-card authentication, SSH certificates, and Unicode support.
 * [Console](https://sourceforge.net/projects/console/) - Console is a Windows console window enhancement.
 * [Contour](https://contour-terminal.org/) - is a modern, actually fast, modal terminal emulator. It aims to be the daily driver of power users looking for modern terminal features.
@@ -168,10 +168,10 @@ Terminal Emulators
 
 ## Shells
 
-* [PowerShell](https://github.com/PowerShell/PowerShell) ⭐ 56,377 | 🐛 1,718 | 🌐 C# | 📅 2026-11-30 - PowerShell for every system!
-* [Nu Shell](https://github.com/nushell/nushell) ⭐ 41,201 | 🐛 687 | 🌐 Rust | 📅 2026-11-29 - A new type of shell.
-* [fish](https://github.com/fish-shell/fish-shell) ⭐ 34,579 | 🐛 592 | 🌐 Rust | 📅 2026-11-30 - The user-friendly command line shell.
-* [xonsh](https://github.com/xonsh/xonsh) ⭐ 9,707 | 🐛 119 | 🌐 Python | 📅 2026-11-30 - 🐚 Python-powered, cross-platform, Unix-gazing shell
+* [PowerShell](https://github.com/PowerShell/PowerShell) ⭐ 56,385 | 🐛 1,729 | 🌐 C# | 📅 2026-12-01 - PowerShell for every system!
+* [Nu Shell](https://github.com/nushell/nushell) ⭐ 41,228 | 🐛 690 | 🌐 Rust | 📅 2026-12-02 - A new type of shell.
+* [fish](https://github.com/fish-shell/fish-shell) ⭐ 34,591 | 🐛 596 | 🌐 Rust | 📅 2026-12-01 - The user-friendly command line shell.
+* [xonsh](https://github.com/xonsh/xonsh) ⭐ 9,710 | 🐛 119 | 🌐 Python | 📅 2026-11-30 - 🐚 Python-powered, cross-platform, Unix-gazing shell
 * [Oils](https://github.com/oilshell/oil) ⭐ 3,410 | 🐛 610 | 🌐 Python | 📅 2026-11-02 - Oils is a new Unix shell. It's our upgrade path from bash to a better language and runtime. It's also for Python and JavaScript users who avoid shell!
 * [Murex](https://github.com/lmorg/murex) ⭐ 1,928 | 🐛 85 | 🌐 Go | 📅 2026-11-10 - A smarter shell and scripting environment with advanced features designed for usability, safety and productivity <https://murex.rocks>
 * [GNU Bash](https://git.savannah.gnu.org/cgit/bash.git/) - Bash is the GNU Project's Bourne Again SHell, a complete implementation of the POSIX shell spec.
@@ -182,8 +182,8 @@ Terminal Emulators
 ### Bash
 
 * [neofetch](https://github.com/dylanaraps/neofetch) ⚠️ Archived - A command-line system information tool written in bash 3.2+.
-* [bashtop](https://github.com/aristocratos/bashtop) ⭐ 11,117 | 🐛 64 | 🌐 Shell | 📅 2023-08-21 - Linux resource monitor.
-* [ble.sh](https://github.com/akinomyoga/ble.sh) ⭐ 4,948 | 🐛 92 | 🌐 Shell | 📅 2026-10-31 - Bash Line Editor -- a full-featured line editor written in pure Bash! Syntax highlighting, auto suggestions, vim modes, etc. are available in Bash interactive sessions!
+* [bashtop](https://github.com/aristocratos/bashtop) ⭐ 11,116 | 🐛 64 | 🌐 Shell | 📅 2023-08-21 - Linux resource monitor.
+* [ble.sh](https://github.com/akinomyoga/ble.sh) ⭐ 4,955 | 🐛 92 | 🌐 Shell | 📅 2026-10-31 - Bash Line Editor -- a full-featured line editor written in pure Bash! Syntax highlighting, auto suggestions, vim modes, etc. are available in Bash interactive sessions!
 * [fff](https://github.com/dylanaraps/fff) ⚠️ Archived - 📁 A simple file manager written in bash.
 * [lsix](https://github.com/hackerb9/lsix) ⭐ 4,174 | 🐛 35 | 🌐 Shell | 📅 2024-06-20 - Like "ls", but for images. Shows thumbnails in terminal using sixel graphics.
 * [screenfetch](https://github.com/KittyKatt/screenFetch) ⭐ 4,082 | 🐛 170 | 🌐 Shell | 📅 2026-10-09 - Fetches system/theme information in terminal for Linux desktop screenshots.
@@ -203,21 +203,21 @@ Terminal Emulators
 
 ### C
 
-* [tmux](https://github.com/tmux/tmux) ⭐ 50,711 | 🐛 30 | 🌐 C | 📅 2026-11-30 - tmux is a terminal multiplexer.
-* [jq](https://github.com/stedolan/jq) ⭐ 36,497 | 🐛 478 | 🌐 C | 📅 2026-11-02 - Command-line JSON processor. <https://stedolan.github.io/jq/>
-* [zstd](https://github.com/facebook/zstd) ⭐ 28,398 | 🐛 400 | 🌐 C | 📅 2026-11-30 - Zstandard - Fast real-time compression algorithm <http://www.zstd.net>
-* [ag](https://github.com/ggreer/the_silver_searcher) ⭐ 27,121 | 🐛 564 | 🌐 C | 📅 2024-06-16 - A code-searching tool similar to ack, but faster. <https://geoff.greer.fm/ag/>
-* [fastfetch](https://github.com/LinusDierheimer/fastfetch) ⭐ 25,508 | 🐛 144 | 🌐 C | 📅 2026-11-30 - Like neofetch, but much faster because written in c. Only Linux.
-* [nnn](https://github.com/jarun/nnn) ⭐ 22,156 | 🐛 1 | 🌐 C | 📅 2026-11-22 - n³ The unorthodox terminal file manager.
-* [ttyd](https://github.com/tsl0922/ttyd) ⭐ 12,699 | 🐛 146 | 🌐 C | 📅 2026-11-24 - Share your terminal over the web.
+* [tmux](https://github.com/tmux/tmux) ⭐ 50,731 | 🐛 35 | 🌐 C | 📅 2026-12-01 - tmux is a terminal multiplexer.
+* [jq](https://github.com/stedolan/jq) ⭐ 36,528 | 🐛 489 | 🌐 C | 📅 2026-12-01 - Command-line JSON processor. <https://stedolan.github.io/jq/>
+* [zstd](https://github.com/facebook/zstd) ⭐ 28,415 | 🐛 378 | 🌐 C | 📅 2026-12-01 - Zstandard - Fast real-time compression algorithm <http://www.zstd.net>
+* [ag](https://github.com/ggreer/the_silver_searcher) ⭐ 27,122 | 🐛 564 | 🌐 C | 📅 2024-06-16 - A code-searching tool similar to ack, but faster. <https://geoff.greer.fm/ag/>
+* [fastfetch](https://github.com/LinusDierheimer/fastfetch) ⭐ 25,520 | 🐛 143 | 🌐 C | 📅 2026-12-02 - Like neofetch, but much faster because written in c. Only Linux.
+* [nnn](https://github.com/jarun/nnn) ⭐ 22,158 | 🐛 1 | 🌐 C | 📅 2026-11-22 - n³ The unorthodox terminal file manager.
+* [ttyd](https://github.com/tsl0922/ttyd) ⭐ 12,704 | 🐛 149 | 🌐 C | 📅 2026-11-24 - Share your terminal over the web.
 * [progress](https://github.com/Xfennec/progress) ⭐ 8,857 | 🐛 67 | 🌐 C | 📅 2024-11-19 - Linux tool to show progress for cp, mv, dd, ... (formerly known as cv).
 * [xhyve](https://github.com/machyve/xhyve) ⭐ 6,435 | 🐛 89 | 🌐 C | 📅 2022-01-29 - xhyve, a lightweight OS X virtualization solution.
 * [htop](https://github.com/hishamhm/htop) ⚠️ Archived - htop is an interactive text-mode process viewer for Unix systems. It aims to be a better 'top'.
-* [chafa](https://github.com/hpjansson/chafa) ⭐ 5,429 | 🐛 55 | 🌐 C | 📅 2026-11-15 - 📺🗿 Terminal graphics for the 21st century.
-* [jo](https://github.com/jpmens/jo) ⭐ 4,871 | 🐛 7 | 🌐 C | 📅 2025-06-20 - JSON output from a shell. <https://jpmens.net/2016/03/05/a-shell-command-to-create-json-jo/>
-* [hstr](https://github.com/dvorka/hstr) ⭐ 4,470 | 🐛 183 | 🌐 C | 📅 2026-11-26 - bash and zsh shell history suggest box - easily view, navigate, search and manage your command history.
-* [vifm](https://github.com/vifm/vifm) ⭐ 3,290 | 🐛 147 | 🌐 C | 📅 2026-11-27 - Vifm is a file manager with curses interface, which provides Vi\[m]-like environment for managing objects within file systems, extended with some useful ideas from mutt. <https://github.com/vifm/vifm> ⭐ 3,290 | 🐛 147 | 🌐 C | 📅 2026-11-27
-* [smenu](https://github.com/p-gen/smenu) ⭐ 2,509 | 🐛 4 | 🌐 C | 📅 2026-11-28 -  Terminal utility that reads words from standard input or from a file and creates an interactive selection window just below the cursor. The selected word(s) are sent to standard output for further processing.
+* [chafa](https://github.com/hpjansson/chafa) ⭐ 5,431 | 🐛 55 | 🌐 C | 📅 2026-11-15 - 📺🗿 Terminal graphics for the 21st century.
+* [jo](https://github.com/jpmens/jo) ⭐ 4,871 | 🐛 7 | 🌐 C | 📅 2026-12-01 - JSON output from a shell. <https://jpmens.net/2016/03/05/a-shell-command-to-create-json-jo/>
+* [hstr](https://github.com/dvorka/hstr) ⭐ 4,471 | 🐛 183 | 🌐 C | 📅 2026-11-26 - bash and zsh shell history suggest box - easily view, navigate, search and manage your command history.
+* [vifm](https://github.com/vifm/vifm) ⭐ 3,291 | 🐛 146 | 🌐 C | 📅 2026-12-01 - Vifm is a file manager with curses interface, which provides Vi\[m]-like environment for managing objects within file systems, extended with some useful ideas from mutt. <https://github.com/vifm/vifm> ⭐ 3,291 | 🐛 146 | 🌐 C | 📅 2026-12-01
+* [smenu](https://github.com/p-gen/smenu) ⭐ 2,512 | 🐛 4 | 🌐 C | 📅 2026-11-28 -  Terminal utility that reads words from standard input or from a file and creates an interactive selection window just below the cursor. The selected word(s) are sent to standard output for further processing.
 * [hashcat](https://github.com/hashcat/hashcat-legacy) ⭐ 2,198 | 🐛 13 | 🌐 C | 📅 2022-09-30 - Advanced CPU-based password recovery utility.
 * [yank](https://github.com/mptre/yank) ⭐ 1,720 | 🐛 3 | 🌐 C | 📅 2026-07-16 - Yank terminal output to clipboard.
 * [catimage](https://github.com/posva/catimg) ⭐ 1,590 | 🐛 15 | 🌐 C | 📅 2026-10-18 - 🦦 Insanely fast image printing in your terminal.
@@ -229,15 +229,15 @@ Terminal Emulators
 
 ### C++
 
-* [flameshot](https://github.com/flameshot-org/flameshot) ⭐ 31,772 | 🐛 762 | 🌐 C++ | 📅 2026-11-23 - Powerful yet simple to use screenshot software 🖥️ 📸.
-* [winget](https://github.com/microsoft/winget-cli) ⭐ 26,661 | 🐛 1,343 | 🌐 C++ | 📅 2026-11-30 - Windows Package Manager CLI (aka winget).
-* [watchman](https://github.com/facebook/watchman) ⭐ 13,780 | 🐛 261 | 🌐 C++ | 📅 2026-11-30 - Watches files and records, or triggers actions, when they change. <https://facebook.github.io/watchman/>
+* [flameshot](https://github.com/flameshot-org/flameshot) ⭐ 31,786 | 🐛 757 | 🌐 C++ | 📅 2026-12-01 - Powerful yet simple to use screenshot software 🖥️ 📸.
+* [winget](https://github.com/microsoft/winget-cli) ⭐ 26,670 | 🐛 1,344 | 🌐 C++ | 📅 2026-12-01 - Windows Package Manager CLI (aka winget).
+* [watchman](https://github.com/facebook/watchman) ⭐ 13,781 | 🐛 263 | 🌐 C++ | 📅 2026-12-01 - Watches files and records, or triggers actions, when they change. <https://facebook.github.io/watchman/>
 * [guetzli](https://github.com/google/guetzli) ⚠️ Archived - Perceptual JPEG encoder.
-* [openalpr](https://github.com/openalpr/openalpr) ⭐ 11,492 | 🐛 522 | 🌐 C++ | 📅 2024-01-11 - Automatic License Plate Recognition library <http://www.openalpr.com>
-* [vtm](https://github.com/netxs-group/VTM) ⭐ 3,383 | 🐛 24 | 🌐 C++ | 📅 2026-11-10 - Terminal multiplexer with TUI window manager and multi-party session sharing <https://vtm.netxs.online/>
-* [timg](https://github.com/hzeller/timg) ⭐ 2,811 | 🐛 40 | 🌐 C++ | 📅 2026-08-05 - A terminal image viewer.
-* [timew](https://github.com/GothenburgBitFactory/timewarrior) ⭐ 1,674 | 🐛 132 | 🌐 C++ | 📅 2026-11-27 - Commandline Time Reporting
-* [mazegen](https://github.com/razimantv/mazegenerator) ⭐ 1,085 | 🐛 5 | 🌐 C++ | 📅 2026-03-06 - Generate mazes of different shapes and arbitrary sizes.
+* [openalpr](https://github.com/openalpr/openalpr) ⭐ 11,493 | 🐛 522 | 🌐 C++ | 📅 2024-01-11 - Automatic License Plate Recognition library <http://www.openalpr.com>
+* [vtm](https://github.com/netxs-group/VTM) ⭐ 3,384 | 🐛 24 | 🌐 C++ | 📅 2026-11-10 - Terminal multiplexer with TUI window manager and multi-party session sharing <https://vtm.netxs.online/>
+* [timg](https://github.com/hzeller/timg) ⭐ 2,812 | 🐛 40 | 🌐 C++ | 📅 2026-08-05 - A terminal image viewer.
+* [timew](https://github.com/GothenburgBitFactory/timewarrior) ⭐ 1,674 | 🐛 129 | 🌐 C++ | 📅 2026-11-30 - Commandline Time Reporting
+* [mazegen](https://github.com/razimantv/mazegenerator) ⭐ 1,084 | 🐛 5 | 🌐 C++ | 📅 2026-03-06 - Generate mazes of different shapes and arbitrary sizes.
 * [zindex](https://github.com/mattgodbolt/zindex) ⭐ 659 | 🐛 9 | 🌐 C++ | 📅 2026-11-10 - Create an index on a compressed text file.
 
 ### CMD
@@ -246,43 +246,43 @@ Terminal Emulators
 
 ### Go
 
-* [fzf](https://github.com/junegunn/fzf) ⭐ 84,678 | 🐛 343 | 🌐 Go | 📅 2026-11-30 - A command-line fuzzy finder.
-* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,198 | 🐛 1,083 | 🌐 Go | 📅 2026-11-30 - Simple terminal UI for git commands.
-* [mkcert](https://github.com/FiloSottile/mkcert) ⭐ 59,964 | 🐛 182 | 🌐 Go | 📅 2024-08-13 - A simple zero-config tool to make locally trusted development certificates with any names you'd like. <https://mkcert.dev>
-* [dive](https://github.com/wagoodman/dive) ⭐ 54,778 | 🐛 156 | 🌐 Go | 📅 2026-11-30 - A tool for exploring each layer in a docker image.
-* [gh](https://github.com/cli/cli) ⭐ 47,356 | 🐛 1,152 | 🌐 Go | 📅 2026-11-30 - GitHub’s official command line tool
-* [croc](https://github.com/schollz/croc) ⭐ 41,090 | 🐛 4 | 🌐 Go | 📅 2026-11-30 - Easily and securely send things from one computer to another 🐊 📦.
-* [micro](https://github.com/zyedidia/micro) ⭐ 30,028 | 🐛 910 | 🌐 Go | 📅 2026-11-30 - A modern and intuitive terminal-based text editor. <https://micro-editor.github.io/>
-* [glow](https://github.com/charmbracelet/glow) ⭐ 28,265 | 🐛 276 | 🌐 Go | 📅 2026-11-30 - Render markdown on the CLI, with pizzazz! 💅🏻
-* [gum](https://github.com/charmbracelet/gum) ⭐ 24,737 | 🐛 226 | 🌐 Go | 📅 2026-11-30 - A tool for glamorous shell scripts 🎀
-* [hub](https://github.com/github/hub) ⭐ 22,958 | 🐛 294 | 🌐 Go | 📅 2024-02-02 - A command-line tool that makes git easier to use with GitHub. <https://hub.github.com/>
-* [goaccess](https://github.com/allinurl/goaccess) ⭐ 21,168 | 🐛 449 | 🌐 C | 📅 2026-11-26 - GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in \*nix systems or through your browser. <https://goaccess.io>
-* [gotty](https://github.com/yudai/gotty) ⭐ 19,555 | 🐛 159 | 🌐 Go | 📅 2024-08-01 - Share your terminal as a web application.
-* [browsh](https://github.com/browsh-org/browsh) ⭐ 19,143 | 🐛 240 | 🌐 JavaScript | 📅 2026-11-02 - A fully-modern text-based browser, rendering to TTY and browsers. <https://www.brow.sh/>
-* [wtf](https://github.com/wtfutil/wtf) ⭐ 17,160 | 🐛 95 | 🌐 Go | 📅 2026-11-28 - The personal information dashboard for your terminal. <http://wtfutil.com>
-* [direnv](https://github.com/direnv/direnv) ⭐ 15,567 | 🐛 354 | 🌐 Go | 📅 2026-11-30 - unclutter your .profile. <http://direnv.net>
-* [duf](https://github.com/muesli/duf) ⭐ 15,408 | 🐛 92 | 🌐 Go | 📅 2026-11-15 - Disk Usage/Free Utility.
-* [sampler](https://github.com/sqshq/sampler) ⭐ 14,823 | 🐛 69 | 🌐 Go | 📅 2024-02-22 - A tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. <https://sampler.dev>
-* [cheat](https://github.com/cheat/cheat) ⭐ 13,514 | 🐛 32 | 🌐 Go | 📅 2026-05-19 - cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind \*nix system administrators of options for commands that they use frequently, but not frequently enough to remember.
+* [fzf](https://github.com/junegunn/fzf) ⭐ 84,715 | 🐛 341 | 🌐 Go | 📅 2026-12-01 - A command-line fuzzy finder.
+* [lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,230 | 🐛 1,073 | 🌐 Go | 📅 2026-12-01 - Simple terminal UI for git commands.
+* [mkcert](https://github.com/FiloSottile/mkcert) ⭐ 59,979 | 🐛 182 | 🌐 Go | 📅 2024-08-13 - A simple zero-config tool to make locally trusted development certificates with any names you'd like. <https://mkcert.dev>
+* [dive](https://github.com/wagoodman/dive) ⭐ 54,785 | 🐛 157 | 🌐 Go | 📅 2026-11-30 - A tool for exploring each layer in a docker image.
+* [gh](https://github.com/cli/cli) ⭐ 47,403 | 🐛 1,147 | 🌐 Go | 📅 2026-12-01 - GitHub’s official command line tool
+* [croc](https://github.com/schollz/croc) ⭐ 41,095 | 🐛 2 | 🌐 Go | 📅 2026-12-02 - Easily and securely send things from one computer to another 🐊 📦.
+* [micro](https://github.com/zyedidia/micro) ⭐ 30,044 | 🐛 912 | 🌐 Go | 📅 2026-12-02 - A modern and intuitive terminal-based text editor. <https://micro-editor.github.io/>
+* [glow](https://github.com/charmbracelet/glow) ⭐ 28,284 | 🐛 274 | 🌐 Go | 📅 2026-12-01 - Render markdown on the CLI, with pizzazz! 💅🏻
+* [gum](https://github.com/charmbracelet/gum) ⭐ 24,748 | 🐛 228 | 🌐 Go | 📅 2026-11-30 - A tool for glamorous shell scripts 🎀
+* [hub](https://github.com/github/hub) ⭐ 22,957 | 🐛 294 | 🌐 Go | 📅 2024-02-02 - A command-line tool that makes git easier to use with GitHub. <https://hub.github.com/>
+* [goaccess](https://github.com/allinurl/goaccess) ⭐ 21,174 | 🐛 448 | 🌐 C | 📅 2026-12-01 - GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in \*nix systems or through your browser. <https://goaccess.io>
+* [gotty](https://github.com/yudai/gotty) ⭐ 19,554 | 🐛 159 | 🌐 Go | 📅 2024-08-01 - Share your terminal as a web application.
+* [browsh](https://github.com/browsh-org/browsh) ⭐ 19,141 | 🐛 240 | 🌐 JavaScript | 📅 2026-11-02 - A fully-modern text-based browser, rendering to TTY and browsers. <https://www.brow.sh/>
+* [wtf](https://github.com/wtfutil/wtf) ⭐ 17,159 | 🐛 95 | 🌐 Go | 📅 2026-11-28 - The personal information dashboard for your terminal. <http://wtfutil.com>
+* [direnv](https://github.com/direnv/direnv) ⭐ 15,568 | 🐛 356 | 🌐 Go | 📅 2026-11-30 - unclutter your .profile. <http://direnv.net>
+* [duf](https://github.com/muesli/duf) ⭐ 15,412 | 🐛 94 | 🌐 Go | 📅 2026-11-15 - Disk Usage/Free Utility.
+* [sampler](https://github.com/sqshq/sampler) ⭐ 14,824 | 🐛 69 | 🌐 Go | 📅 2024-02-22 - A tool for shell commands execution, visualization and alerting. Configured with a simple YAML file. <https://sampler.dev>
+* [cheat](https://github.com/cheat/cheat) ⭐ 13,516 | 🐛 32 | 🌐 Go | 📅 2026-05-19 - cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind \*nix system administrators of options for commands that they use frequently, but not frequently enough to remember.
 * [slides](https://github.com/maaslalani/slides) ⭐ 11,716 | 🐛 79 | 🌐 Go | 📅 2026-07-08 - Terminal based presentation tool <https://maaslalani.com/slides/>
 * [screego](https://github.com/screego/server) ⭐ 10,763 | 🐛 19 | 🌐 Go | 📅 2026-10-25 - Screen sharing for developers. <https://screego.net/>
-* [qrcp](https://github.com/claudiodangelis/qrcp) ⭐ 10,539 | 🐛 10 | 🌐 Go | 📅 2026-11-22 - Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal. <https://claudiodangelis.com/qrcp>
+* [qrcp](https://github.com/claudiodangelis/qrcp) ⭐ 10,540 | 🐛 10 | 🌐 Go | 📅 2026-11-22 - Transfer files over wifi from your computer to your mobile device by scanning a QR code without leaving the terminal. <https://claudiodangelis.com/qrcp>
 * [comcast](https://github.com/tylertreat/comcast) ⭐ 10,520 | 🐛 26 | 🌐 Go | 📅 2025-03-20 - Simulating shitty network connections so you can build better systems.
-* [termshark](https://github.com/gcla/termshark) ⭐ 10,076 | 🐛 52 | 🌐 Go | 📅 2024-04-30 - A terminal UI for tshark, inspired by Wireshark.
-* [scc](https://github.com/boyter/scc) ⭐ 8,911 | 🐛 27 | 🌐 Go | 📅 2026-11-26 -  Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go.
+* [termshark](https://github.com/gcla/termshark) ⭐ 10,078 | 🐛 52 | 🌐 Go | 📅 2024-04-30 - A terminal UI for tshark, inspired by Wireshark.
+* [scc](https://github.com/boyter/scc) ⭐ 8,911 | 🐛 26 | 🌐 Go | 📅 2026-11-30 -  Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go.
 * [up](https://github.com/akavel/up) ⭐ 8,858 | 🐛 30 | 🌐 Go | 📅 2024-09-05 - Ultimate Plumber is a tool for writing Linux pipes with instant live preview.
-* [wego](https://github.com/schachmat/wego) ⭐ 8,576 | 🐛 18 | 🌐 Go | 📅 2026-11-01 -  weather app for the terminal.
+* [wego](https://github.com/schachmat/wego) ⭐ 8,577 | 🐛 18 | 🌐 Go | 📅 2026-11-01 -  weather app for the terminal.
 * [pup](https://github.com/ericchiang/pup) ⭐ 8,428 | 🐛 106 | 🌐 HTML | 📅 2024-05-02 - Parsing HTML at the command line.
 * [gotop](https://github.com/cjbassi/gotop) ⚠️ Archived - **\[DEPRECATED]** A terminal based graphical activity monitor inspired by gtop and vtop.
-* [ticker](https://github.com/achannarasappa/ticker) ⭐ 6,275 | 🐛 32 | 🌐 Go | 📅 2026-06-28 - Terminal stock ticker with live updates and position tracking.
+* [ticker](https://github.com/achannarasappa/ticker) ⭐ 6,276 | 🐛 32 | 🌐 Go | 📅 2026-06-28 - Terminal stock ticker with live updates and position tracking.
 * [bit](https://github.com/chriswalz/bit) ⭐ 6,096 | 🐛 32 | 🌐 Go | 📅 2023-02-21 - Bit is a modern Git CLI.
 * [noti](https://github.com/variadico/noti) ⚠️ Archived - Monitor a process and trigger a notification.
 * [plow](https://github.com/six-ddc/plow) ⭐ 4,513 | 🐛 20 | 🌐 Go | 📅 2026-11-07 - A high-performance HTTP benchmarking tool with real-time web UI and terminal displaying
 * [cointop](https://github.com/miguelmota/cointop) ⚠️ Archived - The fastest and most interactive terminal based UI application for tracking cryptocurrencies. <https://cointop.sh>
 * [fsql](https://github.com/kashav/fsql) ⭐ 3,985 | 🐛 9 | 🌐 Go | 📅 2026-10-02 - Search through your filesystem with SQL-esque queries.
-* [ghq](https://github.com/motemen/ghq) ⭐ 3,834 | 🐛 46 | 🌐 Go | 📅 2026-11-23 - Remote repository management made easy.
+* [ghq](https://github.com/motemen/ghq) ⭐ 3,835 | 🐛 46 | 🌐 Go | 📅 2026-11-23 - Remote repository management made easy.
 * [curlie](https://github.com/rs/curlie) ⭐ 3,735 | 🐛 32 | 🌐 Go | 📅 2025-12-07 - The power of curl, the ease of use of httpie. <https://curlie.io/>
-* [reflex](https://github.com/cespare/reflex) ⭐ 3,552 | 🐛 29 | 🌐 Go | 📅 2026-02-26 - Run a command when files change.
+* [reflex](https://github.com/cespare/reflex) ⭐ 3,551 | 🐛 29 | 🌐 Go | 📅 2026-02-26 - Run a command when files change.
 * [devd](https://github.com/cortesi/devd) ⭐ 3,472 | 🐛 24 | 🌐 Go | 📅 2026-06-21 - A local webserver for developers.
 * [ccat](https://github.com/jingweno/ccat) ⭐ 3,206 | 🐛 41 | 🌐 Go | 📅 2022-09-05 - Colorizing `cat`.
 * [webtty](https://github.com/maxmcd/webtty) ⭐ 2,811 | 🐛 18 | 🌐 Go | 📅 2024-12-11 - Share a terminal session over WebRTC <https://maxmcd.github.io/webtty/>
@@ -298,22 +298,22 @@ Terminal Emulators
 * [switcher](https://github.com/jamescun/switcher) ⭐ 900 | 🐛 4 | 🌐 Go | 📅 2019-03-15 - Run SSH and HTTP(S) on the same port.
 * [ran](https://github.com/m3ng9i/ran) ⭐ 876 | 🐛 13 | 🌐 Go | 📅 2023-02-24 - a simple static web server written in Go.
 * [furious](https://github.com/liamg/furious) ⭐ 608 | 🐛 18 | 🌐 Go | 📅 2025-12-05 - Golang IP/port scanner with SYN (stealth) scanning and device manufacturer identification.
-* [ggc](https://github.com/bmf-san/ggc) ⭐ 288 | 🐛 1 | 🌐 Go | 📅 2026-11-30 - A modern Git CLI tool with both traditional command-line and interactive incremental-search UI.
+* [ggc](https://github.com/bmf-san/ggc) ⭐ 288 | 🐛 0 | 🌐 Go | 📅 2026-12-02 - A modern Git CLI tool with both traditional command-line and interactive incremental-search UI.
 * [goterpix](https://github.com/FinecoFinit/goterpix) ⭐ 4 | 🐛 0 | 🌐 Go | 📅 2025-07-29 - Draw pixel art images with Ansi Escape code.
 * [inlets](https://github.com/alexellis/inlets) -  Expose your local endpoints to the Internet. <https://blog.alexellis.io/https-inlets-local-endpoints/>
 
 ### Haskell
 
-* [pandoc](https://github.com/jgm/pandoc) ⭐ 47,148 | 🐛 1,047 | 🌐 Haskell | 📅 2026-11-30 - Universal markup converter <https://pandoc.org>
-* [shellcheck](https://github.com/koalaman/shellcheck) ⭐ 40,409 | 🐛 1,051 | 🌐 Haskell | 📅 2026-11-30 - ShellCheck, a static analysis tool for shell scripts. <https://www.shellcheck.net/>
+* [pandoc](https://github.com/jgm/pandoc) ⭐ 47,169 | 🐛 1,055 | 🌐 Haskell | 📅 2026-12-01 - Universal markup converter <https://pandoc.org>
+* [shellcheck](https://github.com/koalaman/shellcheck) ⭐ 40,412 | 🐛 1,053 | 🌐 Haskell | 📅 2026-12-01 - ShellCheck, a static analysis tool for shell scripts. <https://www.shellcheck.net/>
 * [bench](https://github.com/Gabriel439/bench) ⭐ 910 | 🐛 9 | 🌐 Haskell | 📅 2025-09-02 - Command-line benchmark tool.
 
 ### Node
 
-* [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,337 | 🐛 310 | 🌐 Markdown | 📅 2026-11-30 - Collaborative cheatsheets for console commands <https://tldr.sh/>
-* [zx](https://github.com/google/zx) ⭐ 45,877 | 🐛 44 | 🌐 JavaScript | 📅 2026-11-05 - A tool for writing better scripts
+* [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,341 | 🐛 381 | 🌐 Markdown | 📅 2026-12-01 - Collaborative cheatsheets for console commands <https://tldr.sh/>
+* [zx](https://github.com/google/zx) ⭐ 45,876 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-05 - A tool for writing better scripts
 * [nativefier](https://github.com/jiahaog/nativefier) ⚠️ Archived -  Make any web page a desktop application.
-* [terminalizer](https://github.com/faressoft/terminalizer) ⭐ 16,171 | 🐛 107 | 🌐 JavaScript | 📅 2024-08-29 - 🦄 Record your terminal and generate animated gif images or share a web player.
+* [terminalizer](https://github.com/faressoft/terminalizer) ⭐ 16,170 | 🐛 107 | 🌐 JavaScript | 📅 2024-08-29 - 🦄 Record your terminal and generate animated gif images or share a web player.
 * [readme](https://github.com/kefranabg/readme-md-generator) ⭐ 11,133 | 🐛 31 | 🌐 JavaScript | 📅 2022-09-20 - CLI that generates beautiful README.md files. <https://www.npmjs.com/package/readme-md-generator>
 * [gtop](https://github.com/aksakalli/gtop) ⭐ 9,936 | 🐛 41 | 🌐 JavaScript | 📅 2025-11-06 - System monitoring dashboard for terminal.
 * [cash](https://github.com/dthree/cash) ⭐ 7,719 | 🐛 39 | 🌐 JavaScript | 📅 2020-01-14 - Cross-platform Linux commands in ES6.
@@ -331,7 +331,7 @@ Terminal Emulators
 * [rtail](https://github.com/kilianc/rtail) ⭐ 1,611 | 🐛 0 | 🌐 Go | 📅 2026-11-13 - Terminal output to the browser in seconds, using UNIX pipes. <http://rtail.org>
 * [catj](https://github.com/soheilpro/catj) ⭐ 1,319 | 🐛 5 | 📅 2020-11-14 - Displays JSON files in a flat format.
 * [football](https://github.com/manrajgrover/football-cli) ⭐ 1,082 | 🐛 26 | 🌐 JavaScript | 📅 2022-12-08 - ⚽ Command line interface for Hackers who love football.
-* [AgentBox](https://github.com/madarco/agentbox) ⭐ 589 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Run multiple coding agents in parallel, each in its own sandboxed VM, launched in detachable tmux sessions.
+* [AgentBox](https://github.com/madarco/agentbox) ⭐ 590 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Run multiple coding agents in parallel, each in its own sandboxed VM, launched in detachable tmux sessions.
 * [splash](https://github.com/splash-cli/splash-cli) ⭐ 580 | 🐛 3 | 🌐 Go | 📅 2026-10-21 - 📸 Beautiful wallpapers from Unsplash 🖼️🛠️
 * [hn](https://github.com/rafaelrinaldi/hn-cli) ⚠️ Archived - 📰 CLI to browse Hacker News.
 * [moro](https://github.com/albacoretuna/moro) ⭐ 460 | 🐛 19 | 🌐 TypeScript | 📅 2024-05-01 - Simple CLI tool for tracking work hours <https://moro.js.org/>
@@ -345,22 +345,22 @@ Terminal Emulators
 
 ### Python
 
-* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 211,864 | 🐛 2,800 | 🌐 Python | 📅 2026-11-24 - A youtube-dl fork with additional features and fixes
-* [youtube-dl](https://github.com/ytdl-org/youtube-dl) ⭐ 141,702 | 🐛 4,112 | 🌐 Python | 📅 2026-11-28 - Command-line program to download videos from YouTube.com and other video sites <http://ytdl-org.github.io/youtube-dl/>
-* [fuck](https://github.com/nvbn/thefuck) ⭐ 98,022 | 🐛 473 | 🌐 Python | 📅 2024-07-19 - Magnificent app which corrects your previous console command.
-* [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,337 | 🐛 310 | 🌐 Markdown | 📅 2026-11-30 - 📚 Simplified and community-driven man pages <https://tldr.sh>
-* [face\_recognition](https://github.com/ageitgey/face_recognition) ⭐ 56,920 | 🐛 834 | 🌐 Python | 📅 2026-06-25 - The world's simplest facial recognition api for Python and the command line.
-* [you-get](https://github.com/soimort/you-get) ⭐ 56,844 | 🐛 382 | 🌐 Python | 📅 2026-11-15 - ⏬ Dumb downloader that scrapes the web <https://you-get.org/>
-* [httpie](https://github.com/jakubroztocil/httpie) ⭐ 38,779 | 🐛 372 | 🌐 Python | 📅 2024-12-17 - As easy as HTTPie /aitch-tee-tee-pie/ 🥧 Modern command line HTTP client – user-friendly curl alternative with intuitive UI, JSON support, syntax highlighting, wget-like downloads, extensions, etc. <https://httpie.org>
-* [glances](https://github.com/nicolargo/glances) ⭐ 34,029 | 🐛 103 | 🌐 Python | 📅 2026-11-30 - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. <http://nicolargo.github.io/glances/>
-* [asciinema](https://github.com/asciinema/asciinema) ⭐ 17,998 | 🐛 13 | 🌐 Rust | 📅 2026-11-27 - Terminal session recorder 📹 <https://asciinema.org>
-* [ranger](https://github.com/ranger/ranger) ⭐ 17,468 | 🐛 895 | 🌐 Python | 📅 2026-11-26 - A VIM-inspired filemanager for the console <https://ranger.github.io/>
-* [wifiphisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,021 | 🐛 354 | 🌐 Python | 📅 2026-05-22 - The Rogue Access Point Framework <https://wifiphisher.org>
-* [mycli](https://github.com/dbcli/mycli) ⭐ 12,006 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting. <http://mycli.net>
-* [datasette](https://github.com/simonw/datasette) ⭐ 11,704 | 🐛 650 | 🌐 Python | 📅 2026-11-30 - A tool for exploring and publishing data. <http://datasette.readthedocs.io/>
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 212,221 | 🐛 2,772 | 🌐 Python | 📅 2026-12-02 - A youtube-dl fork with additional features and fixes
+* [youtube-dl](https://github.com/ytdl-org/youtube-dl) ⭐ 141,717 | 🐛 4,112 | 🌐 Python | 📅 2026-11-28 - Command-line program to download videos from YouTube.com and other video sites <http://ytdl-org.github.io/youtube-dl/>
+* [fuck](https://github.com/nvbn/thefuck) ⭐ 98,024 | 🐛 474 | 🌐 Python | 📅 2024-07-19 - Magnificent app which corrects your previous console command.
+* [tldr](https://github.com/tldr-pages/tldr) ⭐ 64,341 | 🐛 381 | 🌐 Markdown | 📅 2026-12-01 - 📚 Simplified and community-driven man pages <https://tldr.sh>
+* [face\_recognition](https://github.com/ageitgey/face_recognition) ⭐ 56,923 | 🐛 834 | 🌐 Python | 📅 2026-06-25 - The world's simplest facial recognition api for Python and the command line.
+* [you-get](https://github.com/soimort/you-get) ⭐ 56,843 | 🐛 382 | 🌐 Python | 📅 2026-11-15 - ⏬ Dumb downloader that scrapes the web <https://you-get.org/>
+* [httpie](https://github.com/jakubroztocil/httpie) ⭐ 38,790 | 🐛 374 | 🌐 Python | 📅 2024-12-17 - As easy as HTTPie /aitch-tee-tee-pie/ 🥧 Modern command line HTTP client – user-friendly curl alternative with intuitive UI, JSON support, syntax highlighting, wget-like downloads, extensions, etc. <https://httpie.org>
+* [glances](https://github.com/nicolargo/glances) ⭐ 34,035 | 🐛 105 | 🌐 Python | 📅 2026-11-30 - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. <http://nicolargo.github.io/glances/>
+* [asciinema](https://github.com/asciinema/asciinema) ⭐ 18,001 | 🐛 13 | 🌐 Rust | 📅 2026-11-27 - Terminal session recorder 📹 <https://asciinema.org>
+* [ranger](https://github.com/ranger/ranger) ⭐ 17,469 | 🐛 895 | 🌐 Python | 📅 2026-11-26 - A VIM-inspired filemanager for the console <https://ranger.github.io/>
+* [wifiphisher](https://github.com/wifiphisher/wifiphisher) ⭐ 15,022 | 🐛 354 | 🌐 Python | 📅 2026-05-22 - The Rogue Access Point Framework <https://wifiphisher.org>
+* [mycli](https://github.com/dbcli/mycli) ⭐ 12,006 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting. <http://mycli.net>
+* [datasette](https://github.com/simonw/datasette) ⭐ 11,722 | 🐛 649 | 🌐 Python | 📅 2026-12-01 - A tool for exploring and publishing data. <http://datasette.readthedocs.io/>
 * [bpytop](https://github.com/aristocratos/bpytop) ⭐ 10,931 | 🐛 99 | 🌐 Python | 📅 2025-06-01 - Linux/OSX/FreeBSD resource monitor.
 * [http-prompt](https://github.com/eliangcs/http-prompt) ⭐ 9,103 | 🐛 56 | 🌐 Python | 📅 2024-05-21 - HTTPie + prompt\_toolkit = an interactive command-line HTTP client featuring autocomplete and syntax highlighting. <http://http-prompt.com>
-* [buku](https://github.com/jarun/buku) ⭐ 7,258 | 🐛 8 | 🌐 Python | 📅 2026-11-27 - Browser-independent bookmark manager
+* [buku](https://github.com/jarun/buku) ⭐ 7,260 | 🐛 7 | 🌐 Python | 📅 2026-12-01 - Browser-independent bookmark manager
 * [howmanypeoplearearound](https://github.com/schollz/howmanypeoplearearound) ⭐ 7,087 | 🐛 27 | 🌐 Python | 📅 2024-08-17 - Count the number of people around you 👨‍👨‍👦 by monitoring wifi signals 📡.
 * [xxh](https://github.com/xxh/xxh) ⭐ 6,136 | 🐛 30 | 🌐 Python | 📅 2026-06-02 - 🚀 Bring your favorite shell wherever you go through the ssh.
 * [fpp](https://github.com/facebook/PathPicker) ⭐ 5,239 | 🐛 26 | 🌐 Python | 📅 2024-09-05 - PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything.After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you can open them in your favorite editor or execute arbitrary commands. <http://facebook.github.io/PathPicker/>
@@ -369,7 +369,7 @@ Terminal Emulators
 * [hn](https://github.com/donnemartin/haxor-news) ⭐ 4,090 | 🐛 42 | 🌐 Python | 📅 2022-04-22 -  Browse Hacker News like a haxor: A Hacker News command line interface (CLI).
 * [statuspage](https://github.com/jayfk/statuspage) ⭐ 3,868 | 🐛 37 | 🌐 Python | 📅 2022-11-15 - A statuspage generator that lets you host your statuspage for free on Github.
 * [stellar](https://github.com/fastmonkeys/stellar) ⭐ 3,846 | 🐛 31 | 🌐 Python | 📅 2024-12-13 - Fast database snapshot and restore tool for development.
-* [kb](https://github.com/gnebbia/kb) ⭐ 3,431 | 🐛 13 | 🌐 Python | 📅 2025-06-21 - A minimalist command line knowledge base manager.
+* [kb](https://github.com/gnebbia/kb) ⭐ 3,432 | 🐛 13 | 🌐 Python | 📅 2025-06-21 - A minimalist command line knowledge base manager.
 * [legofy](https://github.com/JuanPotato/Legofy) ⭐ 3,171 | 🐛 6 | 🌐 Python | 📅 2024-05-25 - Make images look as if they are made out of 1x1 LEGO blocks.
 * [outrun](https://github.com/Overv/outrun) ⭐ 3,132 | 🐛 14 | 🌐 Python | 📅 2023-01-24 - Execute a local command using the processing power of another Linux machine.
 * [itermocil](https://github.com/TomAnthony/itermocil) ⭐ 2,367 | 🐛 63 | 🌐 Python | 📅 2024-01-19 - Create pre-defined window/pane layouts and run commands in iTerm.
@@ -387,7 +387,7 @@ Terminal Emulators
 
 ### Ruby
 
-* [tmuxinator](https://github.com/tmuxinator/tmuxinator) ⭐ 13,744 | 🐛 97 | 🌐 Ruby | 📅 2026-10-10 -  Manage complex tmux sessions easily.
+* [tmuxinator](https://github.com/tmuxinator/tmuxinator) ⭐ 13,742 | 🐛 97 | 🌐 Ruby | 📅 2026-10-10 -  Manage complex tmux sessions easily.
 * [teamocil](https://github.com/remi/teamocil) ⭐ 2,404 | 🐛 22 | 🌐 Ruby | 📅 2021-03-10 - Teamocil is a simple tool used to automatically create windows and panes in tmux with YAML files.
 * [htty](https://github.com/htty/htty) ⭐ 1,767 | 🐛 34 | 🌐 Ruby | 📅 2021-01-03 - htty is the HTTP TTY, a console application for interacting with web servers. <http://htty.github.io>
 * [doing](https://github.com/ttscoff/doing) ⭐ 1,299 | 🐛 2 | 🌐 Ruby | 📅 2026-07-27 - A command line tool for remembering what you were doing and tracking what you've done.
@@ -396,46 +396,46 @@ Terminal Emulators
 
 ### Rust
 
-* [rg](https://github.com/BurntSushi/ripgrep) ⭐ 70,576 | 🐛 87 | 🌐 Rust | 📅 2026-11-24 - ripgrep recursively searches directories for a regex pattern.
-* [bat](https://github.com/sharkdp/bat) ⭐ 61,636 | 🐛 567 | 🌐 Rust | 📅 2026-11-30 - A cat(1) clone with wings.
-* [starship](https://github.com/starship/starship) ⭐ 61,042 | 🐛 1,070 | 🌐 Rust | 📅 2026-11-30 - ☄🌌️ The cross-shell prompt for astronauts. <https://starship.rs>
-* [hx](https://github.com/helix-editor/helix) ⭐ 47,131 | 🐛 1,775 | 🌐 Rust | 📅 2026-11-30 - A post-modern modal text editor.
-* [fd](https://github.com/sharkdp/fd) ⭐ 45,304 | 🐛 201 | 🌐 Rust | 📅 2026-11-30 - A simple, fast and user-friendly alternative to 'find'
-* [z](https://github.com/ajeetdsouza/zoxide) ⭐ 40,885 | 🐛 167 | 🌐 Rust | 📅 2026-11-30 - A faster way to navigate your filesystem.
-* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,885 | 🐛 167 | 🌐 Rust | 📅 2026-11-30 - A smarter cd command. Supports all major shells.
-* [zellij](https://github.com/zellij-org/zellij) ⭐ 36,370 | 🐛 2,015 | 🌐 Rust | 📅 2026-11-30 - A terminal workspace with batteries included. <https://zellij.dev/>
-* [delta](https://github.com/dandavison/delta) ⭐ 32,946 | 🐛 495 | 🌐 Rust | 📅 2026-11-30 - A viewer for git and diff output
-* [atuin](https://github.com/atuinsh/atuin) ⭐ 32,745 | 🐛 432 | 🌐 Rust | 📅 2026-11-30 - ✨ Magical shell history <https://atuin.sh/>
-* [hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,418 | 🐛 86 | 🌐 Rust | 📅 2026-11-01 - A command-line benchmarking tool.
-* [difft](https://github.com/Wilfred/difftastic) ⭐ 26,299 | 🐛 293 | 🌐 Rust | 📅 2026-11-19 - a structural diff that understands syntax 🟥🟩
-* [coreutils](https://github.com/uutils/coreutils) ⭐ 24,464 | 🐛 1,338 | 🌐 Rust | 📅 2026-11-30 -  Cross-platform Rust rewrite of the GNU coreutils.
-* [exa](https://github.com/ogham/exa) ⭐ 24,451 | 🐛 214 | 🌐 Rust | 📅 2024-09-24 - **\[DEPRECATED]** A modern version of ‘ls’. <https://the.exa.website/>
-* [eza](https://github.com/eza-community/eza) ⭐ 24,155 | 🐛 497 | 🌐 Rust | 📅 2026-08-06 - A modern version of ‘ls’. <https://eza.rocks/>
-* [spt](https://github.com/Rigellute/spotify-tui) ⭐ 19,442 | 🐛 306 | 🌐 Rust | 📅 2024-04-04 - Spotify for the terminal written in Rust 🚀
-* [navi](https://github.com/denisidoro/navi) ⭐ 17,906 | 🐛 131 | 🌐 Rust | 📅 2026-10-16 - An interactive cheatsheet tool for the command-line.
-* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,361 | 🐛 218 | 🌐 Rust | 📅 2026-08-17 - The next gen ls command.
-* [tokei](https://github.com/XAMPPRocky/tokei) ⭐ 15,165 | 🐛 261 | 🌐 Rust | 📅 2026-09-06 - Count your code, quickly.
-* [btm](https://github.com/ClementTsang/bottom) ⭐ 14,365 | 🐛 89 | 🌐 Rust | 📅 2026-11-30 - Yet another cross-platform graphical process/system monitor. <https://clementtsang.github.io/bottom/nightly/>
-* [br](https://github.com/Canop/broot) ⭐ 13,242 | 🐛 103 | 🌐 Rust | 📅 2026-11-12 - A new way to see and navigate directory trees <https://dystroy.org/broot>
-* [dust](https://github.com/bootandy/dust) ⭐ 12,804 | 🐛 10 | 🌐 Rust | 📅 2026-11-25 - A more intuitive version of du in rust.
-* [gping](https://github.com/orf/gping) ⭐ 12,763 | 🐛 44 | 🌐 Rust | 📅 2026-11-26 - Ping, but with a graph.
-* [bandwhich](https://github.com/imsnif/bandwhich) ⭐ 12,152 | 🐛 57 | 🌐 Rust | 📅 2026-08-01 - Terminal bandwidth utilization tool.
+* [rg](https://github.com/BurntSushi/ripgrep) ⭐ 70,635 | 🐛 87 | 🌐 Rust | 📅 2026-11-24 - ripgrep recursively searches directories for a regex pattern.
+* [bat](https://github.com/sharkdp/bat) ⭐ 61,675 | 🐛 576 | 🌐 Rust | 📅 2026-12-01 - A cat(1) clone with wings.
+* [starship](https://github.com/starship/starship) ⭐ 61,066 | 🐛 1,071 | 🌐 Rust | 📅 2026-11-30 - ☄🌌️ The cross-shell prompt for astronauts. <https://starship.rs>
+* [hx](https://github.com/helix-editor/helix) ⭐ 47,154 | 🐛 1,779 | 🌐 Rust | 📅 2026-11-30 - A post-modern modal text editor.
+* [fd](https://github.com/sharkdp/fd) ⭐ 45,331 | 🐛 204 | 🌐 Rust | 📅 2026-12-01 - A simple, fast and user-friendly alternative to 'find'
+* [z](https://github.com/ajeetdsouza/zoxide) ⭐ 40,925 | 🐛 167 | 🌐 Rust | 📅 2026-12-01 - A faster way to navigate your filesystem.
+* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,925 | 🐛 167 | 🌐 Rust | 📅 2026-12-01 - A smarter cd command. Supports all major shells.
+* [zellij](https://github.com/zellij-org/zellij) ⭐ 36,404 | 🐛 2,025 | 🌐 Rust | 📅 2026-11-30 - A terminal workspace with batteries included. <https://zellij.dev/>
+* [delta](https://github.com/dandavison/delta) ⭐ 32,978 | 🐛 495 | 🌐 Rust | 📅 2026-11-30 - A viewer for git and diff output
+* [atuin](https://github.com/atuinsh/atuin) ⭐ 32,785 | 🐛 409 | 🌐 Rust | 📅 2026-12-02 - ✨ Magical shell history <https://atuin.sh/>
+* [hyperfine](https://github.com/sharkdp/hyperfine) ⭐ 29,424 | 🐛 86 | 🌐 Rust | 📅 2026-11-01 - A command-line benchmarking tool.
+* [difft](https://github.com/Wilfred/difftastic) ⭐ 26,315 | 🐛 293 | 🌐 Rust | 📅 2026-11-19 - a structural diff that understands syntax 🟥🟩
+* [coreutils](https://github.com/uutils/coreutils) ⭐ 24,470 | 🐛 1,347 | 🌐 Rust | 📅 2026-12-02 -  Cross-platform Rust rewrite of the GNU coreutils.
+* [exa](https://github.com/ogham/exa) ⭐ 24,453 | 🐛 214 | 🌐 Rust | 📅 2024-09-24 - **\[DEPRECATED]** A modern version of ‘ls’. <https://the.exa.website/>
+* [eza](https://github.com/eza-community/eza) ⭐ 24,188 | 🐛 499 | 🌐 Rust | 📅 2026-08-06 - A modern version of ‘ls’. <https://eza.rocks/>
+* [spt](https://github.com/Rigellute/spotify-tui) ⭐ 19,445 | 🐛 306 | 🌐 Rust | 📅 2024-04-04 - Spotify for the terminal written in Rust 🚀
+* [navi](https://github.com/denisidoro/navi) ⭐ 17,909 | 🐛 131 | 🌐 Rust | 📅 2026-10-16 - An interactive cheatsheet tool for the command-line.
+* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,370 | 🐛 221 | 🌐 Rust | 📅 2026-08-17 - The next gen ls command.
+* [tokei](https://github.com/XAMPPRocky/tokei) ⭐ 15,177 | 🐛 261 | 🌐 Rust | 📅 2026-09-06 - Count your code, quickly.
+* [btm](https://github.com/ClementTsang/bottom) ⭐ 14,392 | 🐛 90 | 🌐 Rust | 📅 2026-12-02 - Yet another cross-platform graphical process/system monitor. <https://clementtsang.github.io/bottom/nightly/>
+* [br](https://github.com/Canop/broot) ⭐ 13,254 | 🐛 103 | 🌐 Rust | 📅 2026-11-12 - A new way to see and navigate directory trees <https://dystroy.org/broot>
+* [dust](https://github.com/bootandy/dust) ⭐ 12,823 | 🐛 11 | 🌐 Rust | 📅 2026-11-25 - A more intuitive version of du in rust.
+* [gping](https://github.com/orf/gping) ⭐ 12,764 | 🐛 44 | 🌐 Rust | 📅 2026-11-26 - Ping, but with a graph.
+* [bandwhich](https://github.com/imsnif/bandwhich) ⭐ 12,162 | 🐛 57 | 🌐 Rust | 📅 2026-08-01 - Terminal bandwidth utilization tool.
 * [xsv](https://github.com/BurntSushi/xsv) ⚠️ Archived - A fast CSV command line toolkit written in Rust.
-* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,370 | 🐛 44 | 🌐 Rust | 📅 2026-04-30 - A command-line hex viewer.
+* [hexyl](https://github.com/sharkdp/hexyl) ⭐ 10,377 | 🐛 44 | 🌐 Rust | 📅 2026-04-30 - A command-line hex viewer.
 * [grex](https://github.com/pemistahl/grex) ⭐ 8,319 | 🐛 24 | 🌐 Rust | 📅 2026-02-27 - A command-line tool and library for generating regular expressions from user-provided test cases.
-* [xh](https://github.com/ducaale/xh) ⭐ 8,267 | 🐛 38 | 🌐 Rust | 📅 2026-11-06 - Friendly and fast tool for sending HTTP requests
+* [xh](https://github.com/ducaale/xh) ⭐ 8,274 | 🐛 38 | 🌐 Rust | 📅 2026-11-06 - Friendly and fast tool for sending HTTP requests
 * [mcfly](https://github.com/cantino/mcfly) ⭐ 7,831 | 🐛 141 | 🌐 Rust | 📅 2026-11-24 - Fly through your shell history. Great Scott!
-* [sd](https://github.com/chmln/sd) ⭐ 7,497 | 🐛 88 | 🌐 Rust | 📅 2026-02-25 - Intuitive find & replace CLI (sed alternative).
+* [sd](https://github.com/chmln/sd) ⭐ 7,504 | 🐛 88 | 🌐 Rust | 📅 2026-02-25 - Intuitive find & replace CLI (sed alternative).
 * [tldr](https://github.com/dbrgn/tealdeer) ⭐ 6,704 | 🐛 22 | 🌐 Rust | 📅 2026-10-24 - A very fast implementation of tldr in Rust.
 * [dog](https://github.com/ogham/dog) ⭐ 6,695 | 🐛 80 | 🌐 Rust | 📅 2024-05-29 - A command-line DNS client. <https://dns.lookup.dog/>
-* [pastel](https://github.com/sharkdp/pastel) ⭐ 6,621 | 🐛 42 | 🌐 Rust | 📅 2026-05-01 - A command-line tool to generate, analyze, convert and manipulate colors.
-* [dua](https://github.com/Byron/dua-cli) ⭐ 6,524 | 🐛 1 | 🌐 Rust | 📅 2026-11-28 - View disk space usage and delete unwanted data, fast. <https://lib.rs/crates/dua-cli>
-* [procs](https://github.com/dalance/procs) ⭐ 6,289 | 🐛 41 | 🌐 Rust | 📅 2026-11-26 - A modern replacement for ps written in Rust.
-* [rustnet](https://github.com/domcyrus/rustnet) ⭐ 5,277 | 🐛 21 | 🌐 Rust | 📅 2026-11-30 - A cross-platform network monitoring TUI with process identification and deep packet inspection.
+* [pastel](https://github.com/sharkdp/pastel) ⭐ 6,630 | 🐛 42 | 🌐 Rust | 📅 2026-05-01 - A command-line tool to generate, analyze, convert and manipulate colors.
+* [dua](https://github.com/Byron/dua-cli) ⭐ 6,535 | 🐛 1 | 🌐 Rust | 📅 2026-11-28 - View disk space usage and delete unwanted data, fast. <https://lib.rs/crates/dua-cli>
+* [procs](https://github.com/dalance/procs) ⭐ 6,297 | 🐛 41 | 🌐 Rust | 📅 2026-11-30 - A modern replacement for ps written in Rust.
+* [rustnet](https://github.com/domcyrus/rustnet) ⭐ 5,278 | 🐛 22 | 🌐 Rust | 📅 2026-12-02 - A cross-platform network monitoring TUI with process identification and deep packet inspection.
 * [amp](https://github.com/jmacdonald/amp) ⭐ 4,144 | 🐛 94 | 🌐 Rust | 📅 2026-06-10 - A complete text editor for your terminal.
-* [findomain](https://github.com/Edu4rdSHL/findomain) ⭐ 3,846 | 🐛 2 | 🌐 Rust | 📅 2026-11-28 - The fastest and cross-platform subdomain enumerator, don't waste your time.
-* [joshuto](https://github.com/kamiyaa/joshuto) ⭐ 3,746 | 🐛 101 | 🌐 Rust | 📅 2026-10-26 - ranger-like terminal file manager written in Rust
-* [viu](https://github.com/atanunq/viu) ⭐ 3,318 | 🐛 51 | 🌐 Rust | 📅 2025-12-15 - Simple terminal image viewer written in Rust.
+* [findomain](https://github.com/Edu4rdSHL/findomain) ⭐ 3,849 | 🐛 2 | 🌐 Rust | 📅 2026-11-28 - The fastest and cross-platform subdomain enumerator, don't waste your time.
+* [joshuto](https://github.com/kamiyaa/joshuto) ⭐ 3,747 | 🐛 101 | 🌐 Rust | 📅 2026-10-26 - ranger-like terminal file manager written in Rust
+* [viu](https://github.com/atanunq/viu) ⭐ 3,319 | 🐛 51 | 🌐 Rust | 📅 2025-12-15 - Simple terminal image viewer written in Rust.
 * [zenith](https://github.com/bvaisvil/zenith) ⭐ 3,078 | 🐛 40 | 🌐 Rust | 📅 2026-10-01 - sort of like top or htop but with zoom-able charts, CPU, GPU, network, and disk usage.
 * [loc](https://github.com/cgag/loc) ⭐ 2,454 | 🐛 64 | 🌐 Rust | 📅 2024-04-21 - Count lines of code quickly.
 * [rq](https://github.com/dflemstr/rq) ⭐ 2,297 | 🐛 39 | 🌐 Rust | 📅 2023-12-21 - Record Query - A tool for doing record analysis and transformation.
@@ -444,13 +444,13 @@ Terminal Emulators
 * [tre](https://github.com/dduan/tre) ⭐ 1,229 | 🐛 23 | 🌐 Rust | 📅 2024-09-03 - Tree command, improved.
 * [eureka](https://github.com/simeg/eureka) ⭐ 888 | 🐛 6 | 🌐 Rust | 📅 2026-08-28 - 💡 CLI tool to input and store your ideas without leaving the terminal.
 * [Tura](https://github.com/Tura-AI/tura) ⭐ 668 | 🐛 5 | 🌐 Rust | 📅 2026-10-07 - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it.
-* [alphai-tui](https://github.com/makeev/alphai-tui) ⭐ 100 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 - Stock dashboard with quotes, candlestick charts, portfolio tracking, AI-scored news and SEC insider filings.
+* [alphai-tui](https://github.com/makeev/alphai-tui) ⭐ 101 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 - Stock dashboard with quotes, candlestick charts, portfolio tracking, AI-scored news and SEC insider filings.
 * [weztermocil](https://github.com/alexcaza/weztermocil) ⭐ 14 | 🐛 1 | 🌐 Rust | 📅 2024-04-12 - Automatically create windows and panes in Wezterm via YAML configs (like Teamocil and iTermocil).
 
 ### sh
 
-* [nvm](https://github.com/nvm-sh/nvm) ⭐ 96,299 | 🐛 354 | 🌐 Shell | 📅 2026-11-30 - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
-* [nb](https://github.com/xwmx/nb) ⭐ 8,493 | 🐛 155 | 🌐 Shell | 📅 2026-11-25 - CLI plain-text note-taking, bookmarking, and archiving with encryption, filtering and search, Git-backed versioning and syncing, Pandoc-backed conversion, and more in a single portable script. <https://xwmx.github.io/nb/>
+* [nvm](https://github.com/nvm-sh/nvm) ⭐ 96,340 | 🐛 354 | 🌐 Shell | 📅 2026-12-01 - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
+* [nb](https://github.com/xwmx/nb) ⭐ 8,496 | 🐛 156 | 🌐 Shell | 📅 2026-11-25 - CLI plain-text note-taking, bookmarking, and archiving with encryption, filtering and search, Git-backed versioning and syncing, Pandoc-backed conversion, and more in a single portable script. <https://xwmx.github.io/nb/>
 * [takeover.sh](https://github.com/marcan/takeover.sh) ⭐ 7,337 | 🐛 4 | 🌐 Shell | 📅 2021-07-27 - Wipe and reinstall a running Linux system via SSH, without rebooting. You know you want to.
 * [ansiweather](https://github.com/fcambus/ansiweather) ⭐ 1,949 | 🐛 0 | 🌐 Shell | 📅 2026-07-24 - Weather in terminal, with ANSI colors and Unicode symbols
 * [tuxi](https://github.com/Bugswriter/tuxi) ⚠️ Archived - Tuxi is a cli assistant. Get answers of your questions instantly.
@@ -459,10 +459,10 @@ Terminal Emulators
 
 ### sh (macOS)
 
-* [mas](https://github.com/mas-cli/mas) ⭐ 12,445 | 🐛 92 | 🌐 Swift | 📅 2026-11-30 - 📦 Mac App Store command line interface.
-* [m-cli](https://github.com/rgcr/m-cli) ⭐ 9,923 | 🐛 14 | 🌐 Shell | 📅 2026-06-02 -  Swiss Army Knife for macOS.
-* [mac](https://github.com/guarinogabriel/Mac-CLI) ⭐ 9,139 | 🐛 0 | 🌐 Shell | 📅 2026-02-28 -  OS X command line tools for developers – The ultimate tool to manage your Mac. It provides a huge set of command line commands that automatize the usage of your OS X system.
-* [x-cmd](https://github.com/x-cmd/x-cmd) ⭐ 4,770 | 🐛 124 | 🌐 Awk | 📅 2026-11-24 A vast and interesting collection of tools that can then bootstrap lots of other programs / functions in a consistent and structured way.
+* [mas](https://github.com/mas-cli/mas) ⭐ 12,448 | 🐛 92 | 🌐 Swift | 📅 2026-11-30 - 📦 Mac App Store command line interface.
+* [m-cli](https://github.com/rgcr/m-cli) ⭐ 9,924 | 🐛 14 | 🌐 Shell | 📅 2026-06-02 -  Swiss Army Knife for macOS.
+* [mac](https://github.com/guarinogabriel/Mac-CLI) ⭐ 9,140 | 🐛 0 | 🌐 Shell | 📅 2026-02-28 -  OS X command line tools for developers – The ultimate tool to manage your Mac. It provides a huge set of command line commands that automatize the usage of your OS X system.
+* [x-cmd](https://github.com/x-cmd/x-cmd) ⭐ 4,773 | 🐛 124 | 🌐 Awk | 📅 2026-11-24 A vast and interesting collection of tools that can then bootstrap lots of other programs / functions in a consistent and structured way.
 * [pfetch](https://github.com/dylanaraps/pfetch) ⚠️ Archived - 🐧 A pretty system information tool written in POSIX sh.
 * [termtile](https://github.com/apaszke/termtile) ⭐ 1,277 | 🐛 5 | 🌐 AppleScript | 📅 2015-10-01 - Terminal window manager for OS X.
 * [lsusb](https://github.com/jlhonora/lsusb) ⭐ 395 | 🐛 13 | 🌐 Shell | 📅 2025-12-09 - lsusb command for Mac OS X.
@@ -473,8 +473,8 @@ Terminal Emulators
 
 ## Dotfiles
 
-* [dotfiles](https://github.com/mathiasbynens/dotfiles) ⭐ 31,524 | 🐛 185 | 🌐 Shell | 📅 2024-08-05 - 🔧 .files, including \~/.macos — sensible hacker defaults for macOS
-* [dotfiles-public](https://github.com/craftzdog/dotfiles-public) ⭐ 7,351 | 🐛 19 | 🌐 Lua | 📅 2026-11-29 - My personal dotfiles
+* [dotfiles](https://github.com/mathiasbynens/dotfiles) ⭐ 31,527 | 🐛 185 | 🌐 Shell | 📅 2024-08-05 - 🔧 .files, including \~/.macos — sensible hacker defaults for macOS
+* [dotfiles-public](https://github.com/craftzdog/dotfiles-public) ⭐ 7,358 | 🐛 19 | 🌐 Lua | 📅 2026-12-02 - My personal dotfiles
 * [dotfiles](https://github.com/dikiaap/dotfiles) ⭐ 1,484 | 🐛 0 | 🌐 Shell | 📅 2025-06-15
 * [dotfiles](https://github.com/nickjj/dotfiles) ⭐ 1,362 | 🐛 1 | 🌐 Shell | 📅 2026-11-27 - Settings for various tools I use.
 * [\~/.dotfiles](https://github.com/maximbaz/dotfiles) ⭐ 1,087 | 🐛 0 | 🌐 Nix | 📅 2026-11-19 - Configuration for Arch Linux, sway, kitty, kakoune, zsh and more + scripted installation guide.
@@ -492,14 +492,14 @@ Terminal Emulators
 ### Bash
 
 * [pure bash bible](https://github.com/dylanaraps/pure-bash-bible) ⚠️ Archived - A collection of pure bash alternatives to external processes.
-* [Bash-Snippets](https://github.com/alexanderepstein/Bash-Snippets) ⭐ 9,956 | 🐛 14 | 🌐 Shell | 📅 2024-05-04 - A collection of small bash scripts for heavy terminal users
+* [Bash-Snippets](https://github.com/alexanderepstein/Bash-Snippets) ⭐ 9,955 | 🐛 14 | 🌐 Shell | 📅 2024-05-04 - A collection of small bash scripts for heavy terminal users
 
 ### sh
 
-* [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,863 | 🐛 256 | 📅 2024-06-25 - Master the command line, in one page.
-* [acme.sh](https://github.com/Neilpang/acme.sh) ⭐ 48,002 | 🐛 107 | 🌐 Shell | 📅 2026-11-30 - A pure Unix shell script implementing ACME client protocol. <https://acme.sh>
+* [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,882 | 🐛 258 | 📅 2024-06-25 - Master the command line, in one page.
+* [acme.sh](https://github.com/Neilpang/acme.sh) ⭐ 48,009 | 🐛 111 | 🌐 Shell | 📅 2026-12-02 - A pure Unix shell script implementing ACME client protocol. <https://acme.sh>
 * [Command Line Text Processing](https://github.com/learnbyexample/Command-line-text-processing) ⚠️ Archived - From finding text to search and replace, from sorting to beautifying text and more.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
